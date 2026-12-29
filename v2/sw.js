@@ -1,7 +1,7 @@
 /* Cache namespace belongs exclusively to /v2/. */
 const PREFIX = 'debitar-v2-';
-const CACHE = PREFIX + '3005';
-const ASSETS = ['./', 'index.html', 'manifest.webmanifest', '../debitar-logo.png'];
+const CACHE = PREFIX + '3006';
+const ASSETS = ['./', 'index.html', 'manifest.webmanifest', '../debitar-logo.png', 'logo-debitar.webp', 'cobros-office.jpg'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
 });
